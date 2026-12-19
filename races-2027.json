@@ -4,14 +4,14 @@
   "events": [
     {
       "id": "ncnca-2027-1",
-      "date": "2027-01-30",
+      "date": "2027-01-23",
       "name": "Cal Aggie Criterium",
       "type": "Criterium",
       "location": "Sacramento, CA"
     },
     {
       "id": "ncnca-2027-2",
-      "date": "2027-01-31",
+      "date": "2027-01-24",
       "name": "UC Davis Flatlands",
       "type": "Circuit",
       "location": "Davis, CA"
